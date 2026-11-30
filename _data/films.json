@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "date": "2026-11-30",
+      "id": "EP05",
+      "slug": "break-time-queue",
+      "title": "Ten minutes of break, nine in the queue?",
+      "summary": "One fountain in a busy playground means most of break is spent queuing. The Topserw GYQ outdoor station gives a bottle filler and two side bowls on one stainless steel pedestal.",
+      "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/642d8cb1-87e4-4550-b7f7-92cef4812b24.mp4",
+      "poster": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/80ca29b1-387b-4c79-8a43-0b76e15c27e1.jpg",
+      "duration": 25,
+      "product_id": "topserw-gyq",
+      "product_name": "Topserw GYQ",
+      "transcript": "Ten minutes of break. Nine of them in the queue for the fountain. Here's the fix. The Topserw GYQ. A bottle filler and two side bowls on one stainless steel station. A laminar bottle stream, with push button or sensor operation. Got a school like this? Send us your scope at aquelon.com."
+    },
+    {
       "date": "2026-11-26",
       "id": "EP04",
       "slug": "dog-at-the-fountain",
