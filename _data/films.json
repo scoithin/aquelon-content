@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "date": "2026-12-01",
+      "id": "EP06",
+      "slug": "no-water-main-safety-shower",
+      "title": "No water main for a safety shower?",
+      "summary": "Remote sites cannot always rely on a mains supply. This Hughes tank fed safety shower carries a 1500 litre jacketed and insulated overhead tank and delivers 76 litres a minute for 15 minutes.",
+      "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/5acaeda4-98b9-486e-89eb-0181ae0aa49b.mp4",
+      "poster": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/c3d429a7-8a30-4779-bb8c-b5a96dbe5dbd.jpg",
+      "duration": 30,
+      "product_id": "hughes-exp-j-14ks-1500",
+      "product_name": "Hughes 1500 L tank shower",
+      "transcript": "You need a safety shower. You've got sand, sun, and a camel. What you haven't got is a water main. Here's the fix. A Hughes tank fed safety shower. A fifteen hundred litre overhead tank, jacketed and insulated, delivering seventy six litres a minute for fifteen minutes, with chiller options for hot climates. Got a site like this? Send us your scope at aquelon.com."
+    },
+    {
       "date": "2026-11-30",
       "id": "EP05",
       "slug": "break-time-queue",
