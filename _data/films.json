@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "date": "2026-12-03",
+      "id": "EP07",
+      "slug": "no-socket-for-a-bottle-filler",
+      "title": "No socket for a bottle filler?",
+      "summary": "A sensor bottle filler is easy to want and harder to wire. The Topserw BF16-BAT sensor version runs on six AA batteries, with button and mains sensor versions in the same range.",
+      "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/d1af8379-9a0a-4160-b95a-926b77cba29d.mp4",
+      "poster": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/a5b7e802-0a95-42d7-923b-483632cfafb2.jpg",
+      "duration": 25,
+      "product_id": "topserw-bf15",
+      "product_name": "Topserw BF16-BAT",
+      "transcript": "Everyone wants a touch free bottle filler. Then someone asks where the power's coming from. Here's the fix. The Topserw BF16-BAT. A wall mounted sensor bottle filler that runs on six AA batteries. There's a button version too. Got a building like this? Send us your scope at aquelon.com."
+    },
+    {
       "date": "2026-12-01",
       "id": "EP06",
       "slug": "no-water-main-safety-shower",
