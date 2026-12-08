@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "date": "2026-12-08",
+      "id": "EP09",
+      "slug": "eye-wash-across-the-room",
+      "title": "Is the eye wash across the room?",
+      "summary": "On a crowded lab, the eye wash station can be a long way from the bench. The Acorn S0001 drench hose adds a spray right at the bench, with a self closing squeeze lever, a flip dust cover and an eight foot hose.",
+      "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/cc0b60ae-7652-493c-8105-58d94f12f383.mp4",
+      "poster": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/0f496516-2815-457a-b855-871d5c2f14a8.jpg",
+      "duration": 29,
+      "product_id": "acorn-s0001",
+      "product_name": "Acorn S0001",
+      "transcript": "The eye wash station is right over there. Past four benches, two fridges and a fume cupboard. Here's the fix. Add the Acorn S0001 drench hose at the bench. A self closing squeeze lever, a spray head with a flip dust cover, an eight foot hose, and a weekly test tag. Got a lab like this? Send us your scope at aquelon.com."
+    },
+    {
       "date": "2026-12-06",
       "id": "EP08",
       "slug": "fountain-that-blends-in",
