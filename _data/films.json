@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "date": "2026-12-10",
+      "id": "EP10",
+      "slug": "mountain-of-plastic-bottles",
+      "title": "A mountain of plastic bottles?",
+      "summary": "A building that runs on bottled water fills its bins fast. The Murdock BF12S adds a sensor bottle filler to Murdock A17 Series coolers, with laminar flow at 1.2 gallons a minute and a bottle counter.",
+      "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/c15a58d9-36f7-457d-9ec2-4d698a4a27e7.mp4",
+      "poster": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/c2127b8d-169e-4a00-9f63-c14369277ff3.jpg",
+      "duration": 28,
+      "product_id": "murdock-bf12s",
+      "product_name": "Murdock BF12S",
+      "transcript": "Monday. The bins are full. Tuesday. The bins are a mountain. Here's the fix. The Murdock BF12S. A sensor bottle filler that adds to Murdock A17 Series coolers, with laminar flow at one point two gallons a minute and a bottle counter. Got a building like this? Send us your scope at aquelon.com."
+    },
+    {
       "date": "2026-12-08",
       "id": "EP09",
       "slug": "eye-wash-across-the-room",
