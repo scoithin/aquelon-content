@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "date": "2026-12-15",
+      "id": "EP12",
+      "slug": "hazard-keeps-moving",
+      "title": "The hazard keeps moving?",
+      "summary": "On some sites the hazard moves from job to job, and a fixed shower stays put. The Hughes STD-40K/45G is a 114 litre mobile safety shower with eye wash on large pneumatic tyres.",
+      "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/cc2171ff-0a59-4559-96a0-328bd0ae6bb1.mp4",
+      "poster": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/290f87b3-4c93-4dbf-91d1-700bd8cdc227.jpg",
+      "duration": 30,
+      "product_id": "hughes-std-40k-45g",
+      "product_name": "Hughes STD-40K/45G",
+      "transcript": "Monday, the job is here. Wednesday, it is over there. The safety shower is still back here. Here's the fix. The Hughes STD-40K/45G. A one hundred and fourteen litre mobile safety shower with eye wash, on large pneumatic tyres, with constant flow for over a minute and a half. Got a site like this? Send us your scope at aquelon.com."
+    },
+    {
       "date": "2026-12-13",
       "id": "EP11",
       "slug": "school-fountain-cup-or-no-cup",
