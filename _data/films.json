@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "date": "2026-12-20",
+      "id": "EP14",
+      "slug": "queue-in-the-heat",
+      "title": "Queuing in the midday heat?",
+      "summary": "A queue outside in the afternoon sun is hard work. The Murdock M-PCMST84 is a column mister with eight nozzles in vandal and corrosion resistant stainless steel, which Murdock describes as perfect for hot, dry climates.",
+      "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/22e6eb20-448c-4be3-bb24-5e36dec75867.mp4",
+      "poster": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/8dee3c98-89d2-471d-90d5-34921acfd9f4.jpg",
+      "duration": 29,
+      "product_id": "murdock-m-pcmst84",
+      "product_name": "Murdock M-PCMST84",
+      "transcript": "The queue is long. The sun is not going anywhere. Neither is the queue. Here's the fix. The Murdock M-PCMST84. A column mister with eight nozzles, pushbutton activation, and vandal and corrosion resistant stainless steel. Murdock calls it perfect for hot, dry climates. Got a queue like this? Send us your scope at aquelon.com."
+    },
+    {
       "date": "2026-12-17",
       "id": "EP13",
       "slug": "sticky-hands-at-the-picnic",
