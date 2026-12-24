@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "date": "2026-12-24",
+      "id": "EP16",
+      "slug": "is-the-water-cold-yet",
+      "title": "Is the water cold yet?",
+      "summary": "On a hot site, nobody wants to guess whether the water is cold. The Emsas EQ 150 is an industrial chilled water station with 3 taps, a 150 litre cold water production capacity and a digital temperature display.",
+      "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/282f8e5f-0156-4d59-b808-26bafff28c6d.mp4",
+      "poster": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/43f1beb4-2c13-4941-b81f-34c07d062fd5.jpg",
+      "duration": 28,
+      "product_id": "emsas-eq-150",
+      "product_name": "Emsas EQ 150",
+      "transcript": "Is it cold? Is it warm? Only one way to find out. Here's the fix. The Emsas EQ 150. An industrial chilled water station with three taps, a one hundred and fifty litre cold water production capacity, a stainless steel tank, and a digital temperature display. Got a site like this? Send us your scope at aquelon.com."
+    },
+    {
       "date": "2026-12-22",
       "id": "EP15",
       "slug": "eye-wash-with-no-plumbing",
