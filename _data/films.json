@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "date": "2026-12-29",
+      "id": "EP18",
+      "slug": "decon-shower-in-two-minutes",
+      "title": "A decontamination shower, fast?",
+      "summary": "Emergency responders need a decontamination shower set up fast, right where the incident is. The Hughes PORTAflex 300/16E deploys in under two minutes, with four shower legs and 16 nozzles for 360 degree coverage.",
+      "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/c1aa16d9-9a3c-4321-9753-ea282fbb9afb.mp4",
+      "poster": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/bc04026f-41ff-4aa0-b27b-f7a9604518ff.jpg",
+      "duration": 30,
+      "product_id": "hughes-portaflex-300-16e",
+      "product_name": "Hughes PORTAflex 300/16E",
+      "transcript": "The incident is here. The decontamination kit is in a heap. And the instructions are very long. Here's the fix. The Hughes PORTAflex 300/16E. It deploys in under two minutes, with four shower legs, sixteen nozzles for three hundred and sixty degree coverage, and a case that doubles as a non slip base. Got a team like this? Send us your scope at aquelon.com."
+    },
+    {
       "date": "2026-12-27",
       "id": "EP17",
       "slug": "sand-in-the-lobby",
